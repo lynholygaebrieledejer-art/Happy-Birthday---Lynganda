@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy 20th Birthday</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+                ANIMATED BACKGROUND
+    =========================================== -->
+
+    <div class="background">
+
+        <div class="stars"></div>
+
+        <div class="sparkles"></div>
+
+        <div class="floating-circles"></div>
+
+        <div class="balloons">
+
+            <div class="balloon blue"></div>
+            <div class="balloon white"></div>
+            <div class="balloon silver"></div>
+            <div class="balloon blue"></div>
+            <div class="balloon white"></div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+                MAIN CONTAINER
+    =========================================== -->
+
+    <main class="container">
+
+        <!-- Title -->
+
+        <header>
+
+            <h1>🎉 Happy Birthday 🎉</h1>
+
+            <h2>Welcome to Your Birthday Surprise 💙</h2>
+
+        </header>
+
+        <!-- Gift Section -->
+
+        <section class="gift-container">
+
+            <div class="gift-box" id="giftBox">
+
+                <div class="gift-light"></div>
+
+                <div class="gift-lid">
+
+                    <div class="gift-bow"></div>
+
+                </div>
+
+                <div class="gift-body">
+
+                    <div class="gift-ribbon vertical"></div>
+
+                    <div class="gift-ribbon horizontal"></div>
+
+                </div>
+
+            </div>
+
+            <button id="openGift">
+
+                🎁 Open Your Gift
+
+            </button>
+
+            <p id="status">
+
+                Click the button to reveal your birthday surprise.
+
+            </p>
+
+        </section>
+
+        <!-- Cake Section -->
+
+        <section id="cakeSection" class="hidden">
+
+            <div class="cake-stage">
+
+                <div class="cake-container">
+
+                    <div class="cake">
+
+                        <!-- Candles -->
+
+                        <div class="candles">
+
+                            <div class="candle candle-two">
+
+                                <div class="flame" id="flame2"></div>
+
+                                <span class="number">2</span>
+
+                            </div>
+
+                            <div class="candle candle-zero">
+
+                                <div class="flame" id="flame0"></div>
+
+                                <span class="number">0</span>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Cake -->
+
+                        <div class="cake-top"></div>
+
+                        <div class="cake-middle"></div>
+
+                        <div class="cake-bottom"></div>
+
+                        <div class="icing"></div>
+
+                        <div class="drips">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                        <div class="sprinkles"></div>
+
+                        <div class="plate"></div>
+
+                        <div class="cake-glow"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Microphone -->
+
+        <section id="micSection" class="hidden">
+
+            <button id="enableMic">
+
+                🎤 Enable Microphone
+
+            </button>
+
+            <p>
+
+                Blow into your microphone to extinguish the candles.
+
+            </p>
+
+            <div class="volume-box">
+
+                <div class="volume-bar">
+
+                    <div id="volumeLevel"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+       
+
+    <!-- Celebration Effects -->
+
+    <div id="smokeContainer"></div>
+
+    <div id="confettiContainer"></div>
+
+    <div id="fireworks"></div>
+
+    <div id="heartsContainer"></div>
+
+    <!-- Audio -->
+
+    <audio id="birthdaySong">
+
+<source src="Happy Birthday (Piano Version).mp3">
+    </audio>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+    <div id="heartsContainer"></div>
+    <button id="restartButton" onclick="restartBirthday()">
+    🔄 Celebrate Again
+</button>
+
+<!-- ================= FINAL SCENE ================= -->
+<section id="letterSection" class="hidden">
+
+    <div class="slice-stage">
+
+        <!-- ================= CAKE WRAPPER ================= -->
+        <div class="cake-wrapper" id="cake">
+
+            <!-- KNIFE -->
+            <div id="knife">
+                <div class="knife-blade"></div>
+                <div class="knife-handle"></div>
+            </div>
+
+            <!-- CAKE SPLIT PARTS -->
+            <div class="cake-left">
+                <div class="cake-top"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+            <div class="cake-right">
+                <div class="cake-top"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+        </div>
+
+        <!-- ================= ENVELOPE ================= -->
+        <div class="envelope hidden" id="openLetter">
+
+            <div class="letter-content">
+                <p id="typedMessage"></p>
+            </div>
+
+            <p class="letter-text">Click the letter...</p>
+
+        </div>
+        <div id="knife"></div>
+        <div id="letterSection">
+            <div id="openLetter">
+                <div class="cake">
+
+                    <div id="photoPopup" class="popup">
+
+    <div class="photo photo1">
+        <img src="images/photo1.jpg">
+        <p>Our First Picture ❤️</p>
+    </div>
+
+    <div class="photo photo2">
+        <img src="images/photo2.jpg">
+        <p>My Favorite 💕</p>
+    </div>
+
+    <div class="photo photo3">
+        <img src="images/photo3.jpg">
+        <p>Always You 🌸</p>
+    </div>
+
+    <div class="photo photo4">
+        <img src="images/photo4.jpg">
+        <p>Happy Birthday! 🎂</p>
+    </div>
+
+</div>
+
+    </div>
+
+</section>
